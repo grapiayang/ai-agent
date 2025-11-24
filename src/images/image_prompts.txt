@@ -1,0 +1,28 @@
+[Main Page]
+1. HERO_BG
+   - Description: 어두운 네이비 배경에 빛나는 데이터 라인과 AI 뇌 구조가 형상화된 미래지향적 이미지.
+   - Prompt: futuristic artificial intelligence brain connecting dots, dark blue background, glowing neon lines, cybernetic style, 8k resolution, web banner --ar 16:9
+
+2. FEATURE_ICON_1 (AI Coding)
+   - Description: 로봇 손이 코드를 작성하거나 웹사이트 블록을 조립하는 3D 일러스트.
+   - Prompt: 3d isometric illustration of a robot hand building a website layout, glowing blocks, tech style, clean background --v 6.0
+
+[Sub 1: Curriculum]
+3. CURRICULUM_HERO
+   - Description: 집중해서 노트북으로 작업하는 현대적인 직장인의 모습 (사이드 뷰).
+   - Prompt: young professional working on a laptop in a modern cafe, focus, depth of field, warm lighting, realistic photo --ar 2:1
+
+[Sub 2: AI Tools]
+4. TOOL_MIDJOURNEY
+   - Description: 화려하고 추상적인 디지털 아트워크가 생성되는 화면.
+   - Prompt: abstract digital art explosion, vibrant colors, generative art style, computer screen interface overlay --ar 3:2
+
+[Sub 3: Success Stories]
+5. SUCCESS_HERO
+   - Description: 상승하는 그래프와 수익을 상징하는 골드 코인 또는 화살표.
+   - Prompt: upward trending financial graph, golden arrows, success concept, 3d render, clean business style --ar 2:1
+
+[Sub 4: Apply]
+6. APPLY_BG
+   - Description: 깔끔하고 신뢰감 있는 비즈니스 미팅룸 또는 악수하는 손.
+   - Prompt: business handshake close up, blurred modern office background, professional, trust, blue tones --ar 16:9

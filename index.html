@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Web Agency | 1인 에이전시 창업</title>
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="/src/styles/global.css" />
+    
+    <!-- Tailwind CSS (CDN for Preview) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Pretendard', 'sans-serif'],
+            },
+            colors: {
+              primary: '#0F172A', // Deep Space
+              secondary: '#38BDF8', // AI Neon
+              accent: '#A855F7', // Profit Purple
+              text: '#F8FAFC', // White/Gray
+            },
+            backgroundImage: {
+              'hero-gradient': 'linear-gradient(to right bottom, #0F172A, #1e293b)',
+              'glass': 'linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%)',
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Process Shim for React Router & Libraries -->
+    <script>
+      window.process = { env: { NODE_ENV: 'development' } };
+    </script>
+
+    <style>
+      body {
+        background-color: #0F172A;
+        color: #F8FAFC;
+        font-family: 'Pretendard', sans-serif;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0F172A;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #334155;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #475569;
+      }
+    </style>
+    
+    <!-- Import Map for Browser-based Preview -->
+    <script type="importmap">
+    {
+      "imports": {
+        "react-router-dom": "https://esm.sh/react-router-dom@6.22.3?external=react,react-dom",
+        "react-router": "https://esm.sh/react-router@6.22.3?external=react",
+        "@remix-run/router": "https://esm.sh/@remix-run/router@1.15.3",
+        "lucide-react": "https://esm.sh/lucide-react@0.344.0?external=react",
+        "framer-motion": "https://esm.sh/framer-motion@11.0.8?external=react,react-dom",
+        "react": "https://esm.sh/react@18.2.0",
+        "react/": "https://esm.sh/react@18.2.0/",
+        "react-dom": "https://esm.sh/react-dom@18.2.0",
+        "react-dom/": "https://esm.sh/react-dom@18.2.0/",
+        "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+        "scheduler": "https://esm.sh/scheduler@0.23.0",
+        "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@4.2.1",
+        "vite": "https://esm.sh/vite@5.1.4"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
